@@ -20,8 +20,8 @@ Next.js 16, React 19, TypeScript, Tailwind CSS, Supabase, Framer Motion
 ## Getting started
 
 ```bash
-git clone https://github.com/kunal-shetty/habitTracker.git
-cd habitTracker
+git clone https://github.com/kunal-shetty/habit-tracker.git
+cd habit-tracker
 npm install
 ```
 
